@@ -4,8 +4,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Prince Tchibozo — Informatique industrielle</title>
 <link rel="icon" type="image/png" href="favicon.png">
-<link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="print.css" media="print">
+<link rel="stylesheet" href="style.css?v=projects3">
+<link rel="stylesheet" href="print.css?v=projects3" media="print">
 <body>
 <svg style="display:none" xmlns="http://www.w3.org/2000/svg">
 <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
@@ -49,22 +49,42 @@
 </aside>
 <div class="workshop">
 <article>
-<small>Stage ADESTI · 2024</small>
-<h3>Commande de LED depuis une page web</h3>
-<p>J’ai programmé un microcontrôleur dans l’environnement Arduino pour allumer et éteindre des LED depuis une interface web.</p>
-<div class="instrument"><span class="lights" aria-hidden="true"><i></i><i></i><i></i></span>
-<button type="button" id="led">Allumer les LED</button></div>
-<small>Simulation interactive</small>
+<div class="instrument">
+<span class="lights" aria-hidden="true"><i></i><i></i><i></i></span>
+<button type="button" id="led">Allumer les LED</button>
+</div>
+<div class="brief">
+<small>Arduino · Simulation interactive</small>
+<h3>Commande de LED depuis le web</h3>
+<p>À ADESTI, j’ai programmé un microcontrôleur pour allumer et éteindre des LED depuis une page web.</p>
+</div>
 </article>
 <article>
-<small>Stage ADESTI · 2024</small>
-<h3>Affichage de l’heure sur une horloge Arduino</h3>
-<p>J’ai construit une horloge avec une carte Arduino et câblé les composants électroniques sur une platine d’essai.</p>
-<div class="instrument"><time id="clock"></time><span>Cotonou</span></div>
-<small>Simulation · Heure locale au Bénin</small>
-</article>
+<div class="instrument">
+<time id="clock"></time>
+<span class="zone">Cotonou &nbsp; / &nbsp; UTC+1</span>
 </div>
-<details><summary>Portfolio personnel</summary><p>J’ai réuni mes projets et mon parcours sur un site adapté aux ordinateurs et aux téléphones, avec une version téléchargeable de mon CV.</p></details></div></section>
+<div class="brief">
+<small>Arduino · Horloge simulée</small>
+<h3>Affichage de l’heure de Cotonou</h3>
+<p>Lors de mon stage à ADESTI, j’ai câblé une horloge sur une platine d’essai. Cette simulation affiche l’heure locale au Bénin.</p>
+</div>
+</article>
+<article class="web-project">
+<div class="preview" aria-hidden="true">
+<div class="browser-shot">
+<div class="chrome-bar"><i></i></div>
+<div class="mini"><div>Prince<br><em>Tchibozo</em></div><img src="prince.jpg" alt=""></div>
+</div>
+</div>
+<div class="brief">
+<small>HTML · CSS · JavaScript</small>
+<h3>Portfolio personnel</h3>
+<p>J’ai réuni mes projets et mon CV sur une page adaptée aux mobiles et aux ordinateurs. Les simulations permettent de tester mes montages depuis un navigateur.</p>
+<a href="https://github.com/princetchibozo/Portfolio-en-ligne-">Voir le code sur GitHub ↗</a>
+</div>
+</article>
+</div></div></section>
 <section id="competences"><div class="wrap">
 <small>02 / Savoir-faire</small><h2>Compétences en programmation et maintenance<span>.</span></h2>
 <div class="cards">
@@ -91,6 +111,6 @@
 <script src="site.js"></script>
 <script src="visuals.js"></script>
 <script src="sensors.js"></script>
-<script src="workshop.js"></script>
+<script src="workshop.js?v=projects3"></script>
 <script src="contact.js"></script>
 </body></html>

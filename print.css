@@ -1,7 +1,7 @@
 @page{size:A4;margin:14mm}
 body{font-size:10pt;background:white;line-height:1.4}
 .wrap{width:100%}
-header,footer,canvas,.intro,.actions,.orbit,.star,.photo:before,.photo:after,.feature img,.feature:nth-of-type(2),.lesson,details,.instrument,.workshop small,article svg,.cards article p:last-child,.cv,form,#contact p,#contact h2,section small{display:none!important}
+header,footer,canvas,.intro,.actions,.orbit,.star,.photo:before,.photo:after,.feature img,.feature:nth-of-type(2),.lesson,.web-project,.instrument,.workshop small,article svg,.cards article p:last-child,.cv,form,#contact p,#contact h2,section small{display:none!important}
 main{display:flex;flex-direction:column}
 #accueil{order:-2;min-height:0;padding:0;background:white}
 #contact{order:-1;padding:0;border:0}
