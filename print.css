@@ -1,0 +1,31 @@
+@page{size:A4;margin:14mm}
+body{font-size:10pt;background:white;line-height:1.4}
+.wrap{width:100%}
+header,footer,canvas,.intro,.actions,.orbit,.star,.photo:before,.photo:after,.feature img,.feature:nth-of-type(2),.lesson,details,.instrument,.workshop small,article svg,.cards article p:last-child,.cv,form,#contact p,#contact h2,section small{display:none!important}
+main{display:flex;flex-direction:column}
+#accueil{order:-2;min-height:0;padding:0;background:white}
+#contact{order:-1;padding:0;border:0}
+#contact .columns{display:block}
+.hero{grid-template-columns:76% 19%;gap:5%}
+.hero h1{font-size:32pt;margin:6px 0}
+.hero br{display:none}
+.hero p{font-size:11pt;max-width:none;margin:12px 0 0}
+.photo{width:100%;margin:0}
+.portrait{box-shadow:none}
+.location{position:static;transform:none;box-shadow:none;padding:0;font-size:9pt;height:auto;margin:4px auto}
+.location svg{display:none}
+section:not(#accueil){background:white!important}
+section{padding:10px 0}
+#projets{margin-top:12px}
+h2,#projets h2{font-size:18pt;margin:4px 0 10px}
+.feature{display:block;padding:0}
+.feature h3,.workshop h3,h3{font-size:11pt;margin:0;line-height:1.2}
+p,.workshop p{margin:5px 0;line-height:1.4}
+.workshop,.columns{grid-template-columns:1fr 1fr;gap:22px;margin:12px 0 0}
+.cards{grid-template-columns:1fr 1fr 1fr}
+article{border:0;padding:0}
+article p:first-of-type{font-weight:400}
+.languages,.tools{padding-top:5px}
+b{margin-top:10px}
+#parcours .columns>div{padding-left:12px}
+b:before{display:none}

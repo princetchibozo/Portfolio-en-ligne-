@@ -5,6 +5,7 @@
 <title>Prince Tchibozo — Informatique industrielle</title>
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="print.css" media="print">
 <body>
 <svg style="display:none" xmlns="http://www.w3.org/2000/svg">
 <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
@@ -21,7 +22,7 @@
 <div>
 <div class="intro">Bonjour, je suis</div>
 <h1>Prince <br><em>Tchibozo</em></h1>
-<p>Je conçois des objets connectés et j’explore la cybersécurité pour mieux protéger les systèmes industriels.</p>
+<p>Agent de maintenance en informatique industrielle, je programme des cartes électroniques, je câble des montages et je relie des capteurs à des tableaux de bord.</p>
 <div class="actions"><a class="btn primary" href="#projets">Voir mes projets <svg><use href="#arrow"/></svg></a>
 <a class="btn outline" href="Prince-Tchibozo.pdf" download><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Mon CV</a></div>
 </div>
@@ -35,42 +36,61 @@
 </div></div>
 </section>
 <section id="projets"><div class="wrap"><small>01 / Projets</small><h2>Réalisations en informatique industrielle<span>.</span></h2>
-<div class="feature"><img src="prototype.jpg" alt="Montage du prototype de mesure de la pollution de l’air"><div><small>Mémoire de licence · 2024</small><h3>Détection de gaz par capteurs connectés</h3><p>Le prototype que j’ai réalisé avec Jonathan Lokossou détecte la présence de gaz dans une pièce grâce aux capteurs MQ-2 et MQ-7. Une carte ESP32 transmet les mesures par Wi-Fi.</p><p>Nous avons programmé la carte dans l’IDE Arduino et conçu le circuit imprimé pour réunir les composants du prototype.</p></div></div>
-<div class="feature"><div><small>Démonstration interactive</small><h3>Suivi à distance de la qualité de l’air</h3><p>Notre prototype permet de consulter à distance les mesures de deux capteurs de gaz depuis une interface web. La carte ESP32 transmet les données au tableau de bord Node-RED via le protocole MQTT.</p>
+<div class="feature"><img src="prototype.jpg" alt="Montage du prototype de mesure de la pollution de l’air"><div><small>Mémoire de licence · UCAO-UUC · 2024</small><h3>Détection de gaz et de particules fines</h3><p>Avec Jonathan Lokossou, j’ai conçu un dispositif qui suit la qualité de l’air à distance. Le MQ-7 détecte le monoxyde de carbone, le MQ-135 réagit à plusieurs gaz et le SDS011 mesure les particules fines.</p><p>Nous avons programmé la carte dans l’IDE Arduino et conçu le circuit imprimé pour réunir les composants du prototype.</p></div></div>
+<div class="feature"><div><small>Démonstration interactive</small><h3>Suivi à distance de la qualité de l’air</h3><p>Depuis un téléphone, l’application Remote-RED permet de consulter les mesures et leur historique. La carte ESP32 envoie les données par Wi-Fi à Mosquitto, qui les transmet au tableau de bord Node-RED via MQTT.</p>
 <p>Sélectionnez un capteur pour visualiser l’évolution de son signal sur une minute. Les données présentées sont simulées.</p></div>
 <div class="demo"><small>Données simulées · Signal relatif</small>
-<div class="sensors"><button aria-pressed="true">MQ-2</button><button aria-pressed="false">MQ-7</button><output></output></div>
-<svg viewBox="0 0 400 120" aria-hidden="true"><polyline/></svg>
+<div class="sensors"><button aria-pressed="true">MQ-7</button><button aria-pressed="false">MQ-135</button><button aria-pressed="false">SDS011</button><output></output></div>
+<p id="signal" aria-live="polite"></p><svg viewBox="0 0 400 120" aria-hidden="true"><polyline/></svg>
 <div class="axis"><span>−60 s</span><span>−30 s</span><span>0 s</span></div></div></div>
 <aside class="lesson">
 <h3>Compétences acquises en systèmes connectés</h3>
 <p>Ce projet m’a permis de programmer un microcontrôleur, de concevoir un circuit électronique et de transmettre des mesures vers une interface web. Je souhaite désormais approfondir la sécurisation de ces échanges.</p>
 </aside>
+<div class="workshop">
+<article>
+<small>Stage ADESTI · 2024</small>
+<h3>Commande de LED depuis une page web</h3>
+<p>J’ai programmé un microcontrôleur dans l’environnement Arduino pour allumer et éteindre des LED depuis une interface web.</p>
+<div class="instrument"><span class="lights" aria-hidden="true"><i></i><i></i><i></i></span>
+<button type="button" id="led">Allumer les LED</button></div>
+<small>Simulation interactive</small>
+</article>
+<article>
+<small>Stage ADESTI · 2024</small>
+<h3>Affichage de l’heure sur une horloge Arduino</h3>
+<p>J’ai construit une horloge avec une carte Arduino et câblé les composants électroniques sur une platine d’essai.</p>
+<div class="instrument"><time id="clock"></time><span>Cotonou</span></div>
+<small>Simulation · Heure locale au Bénin</small>
+</article>
+</div>
 <details><summary>Portfolio personnel</summary><p>J’ai réuni mes projets et mon parcours sur un site adapté aux ordinateurs et aux téléphones, avec une version téléchargeable de mon CV.</p></details></div></section>
 <section id="competences"><div class="wrap">
 <small>02 / Savoir-faire</small><h2>Compétences en programmation et maintenance<span>.</span></h2>
 <div class="cards">
-<article><svg viewBox="0 0 24 24"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 3l-4 18"/></svg><h3>Développement de programmes et d’interfaces web</h3><p>C, Python, Java, HTML et CSS</p><p>Je passe du code des microcontrôleurs aux interfaces web, comme celles de ce portfolio.</p></article>
+<article><svg viewBox="0 0 24 24"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 3l-4 18"/></svg><h3>Développement de programmes et d’interfaces web</h3><p>C, Python, Java, HTML et CSS</p><p>J’utilise la programmation pour relier une action sur une page web à une commande sur une carte électronique.</p></article>
 
-<article><svg viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2"/><path d="M9 9h6v6H9zM9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3"/></svg><h3>Conception de dispositifs connectés</h3><p>Arduino, ESP32 et capteurs de gaz</p><p>Je relie les capteurs à une carte qui publie ses mesures par Wi-Fi via MQTT.</p></article>
+<article><svg viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2"/><path d="M9 9h6v6H9zM9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3"/></svg><h3>Conception de dispositifs connectés</h3><p>Arduino, ESP32, Fritzing et Proteus</p><p>Je câble les capteurs, puis je configure Mosquitto et Node-RED pour afficher les mesures transmises par MQTT.</p></article>
 
-<article><svg viewBox="0 0 24 24"><path d="M2 12h5l3-9 4 18 3-9h5"/></svg><h3>Diagnostic des équipements industriels</h3><p>Diagnostic et suivi des équipements</p><p>Ma formation m’a appris à rechercher l’origine d’une anomalie et à vérifier le fonctionnement des équipements.</p></article>
+<article><svg viewBox="0 0 24 24"><path d="M2 12h5l3-9 4 18 3-9h5"/></svg><h3>Diagnostic des équipements industriels</h3><p>Automates et GRAFCET</p><p>À ADESTI, j’ai représenté plusieurs processus industriels en GRAFCET pour décrire les étapes de fonctionnement et les conditions de transition.</p></article>
 
-</div></div><div class="wrap languages"><strong>Langues</strong> Français · Anglais · Fon</div></section>
+</div></div><div class="wrap languages"><strong>Langues</strong> Français · Anglais · Fon</div>
+<div class="wrap tools"><strong>Création visuelle</strong> Canva · Dessin</div></section>
 <section id="parcours"><div class="wrap"><small>03 / Parcours</small><h2>Formation et expériences professionnelles<span>.</span></h2>
 <div class="columns"><div><h3>Formations</h3>
 <b>2021 – 2024 · UCAO-UUC</b>Licence professionnelle en informatique industrielle et maintenance
-<b>2021 · Jean Piaget 2</b>Baccalauréat scientifique, série D<b>Objectif de formation</b>Approfondir la cybersécurité des systèmes et des réseaux.</div>
-<div><h3>Expériences</h3><b>Août 2024 · Concentrix Bénin</b>Conseiller client
-<b>Mars – mai 2024 · ADESTI</b>Stage professionnel en maintenance industrielle
+<b>2021 · Jean Piaget 2</b>Baccalauréat scientifique, série D<b>Projet de poursuite d’études</b>Je souhaite approfondir la programmation, l’automatisation et la cybersécurité pour mieux protéger les systèmes industriels connectés.</div>
+<div><h3>Expériences</h3><b>Depuis août 2024 · Concentrix Bénin</b>Conseiller client
+<b>Mars – mai 2024 · ADESTI</b>Stage en maintenance industrielle, câblage et programmation de microcontrôleurs
 <b>Avril – mai 2022 · FNM</b>Stage académique au Fonds national de microfinance<b>2022 – 2024 · LASAP</b>Président des jeunes de l’association Les Amis de Saint Antoine de Padoue</div></div></div><div class="wrap cv"><a class="btn outline" href="Prince-Tchibozo.pdf" download><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Mon CV</a></div></section>
-<section id="contact"><div class="wrap columns"><div><small>04 / Échange</small><h2>Contact et opportunités professionnelles<span>.</span></h2><p>Vous souhaitez parler d’un projet, de mon parcours ou d’une opportunité de stage ? Écrivez-moi.</p><a href="mailto:sahadkelveen@gmail.com">sahadkelveen@gmail.com</a></div>
+<section id="contact"><div class="wrap columns"><div><small>04 / Échange</small><h2>Contact et opportunités professionnelles<span>.</span></h2><p>Vous proposez un stage, une alternance ou un projet en informatique industrielle ? Écrivez-moi.</p><a href="mailto:sahadkelveen@gmail.com">sahadkelveen@gmail.com</a></div>
 <form><label>Nom<input name="nom" required maxlength="80" autocomplete="name"></label><label>Adresse e-mail<input name="email" type="email" required autocomplete="email"></label><label>Message<textarea name="message" required rows="5" maxlength="1200"></textarea></label>
 <button class="btn primary">Préparer l’e-mail <svg><use href="#mail"/></svg></button><p role="status">L’envoi se fait dans votre application de messagerie.</p></form></div></section>
 </main>
-<footer class="wrap"><a class="logo" href="#accueil" aria-label="Prince Tchibozo — Accueil"><img src="monogram.svg" width="62" height="42" alt="PT"></a><a href="#accueil">Retour en haut <svg><use href="#arrow"/></svg></a></footer>
+<footer class="wrap"><a class="logo" href="#accueil" aria-label="Prince Tchibozo — Accueil"><img src="monogram.svg" width="62" height="42" alt="PT"></a><small>© 2026 Prince Tchibozo</small><a href="#accueil">Retour en haut <svg><use href="#arrow"/></svg></a></footer>
 <script src="site.js"></script>
 <script src="visuals.js"></script>
 <script src="sensors.js"></script>
+<script src="workshop.js"></script>
 <script src="contact.js"></script>
 </body></html>
