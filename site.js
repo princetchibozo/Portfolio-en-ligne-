@@ -3,7 +3,7 @@ const menu=document.querySelector('#menu'), nav=document.querySelector('nav')
 function toggle(open){
  nav.classList.toggle('open',open)
  menu.setAttribute('aria-expanded',open)
- menu.textContent=open?'×':'☰'
+ menu.querySelector('path').setAttribute('d',open?'M5 5l14 14M19 5 5 19':'M3 8h18M3 16h18')
 }
 menu.onclick=()=>toggle(!nav.classList.contains('open'))
 nav.onclick=()=>toggle(false)

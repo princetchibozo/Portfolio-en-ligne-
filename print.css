@@ -33,7 +33,9 @@ b:before{display:none}
 .portrait img{display:block;width:100%;height:auto;border-radius:50%}
 .location{background:none;color:var(--ink)}
 .workshop{display:grid}
-h2 em{font-style:normal}
 .brief a{display:none}
 body{font-family:Arial,sans-serif}
 section{padding:6px 0}
+.tags{margin:5px 0;padding:0;list-style:none}
+.tags li{display:inline}
+.tags li+li:before{content:", "}
