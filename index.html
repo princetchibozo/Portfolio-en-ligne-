@@ -2,11 +2,14 @@
 <html lang="fr">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Prince Tchibozo, agent de maintenance en informatique industrielle à Cotonou. Découvrez son prototype de suivi de la qualité de l’air et ses projets Arduino.">
+<link rel="preload" href="fonts/plus-jakarta-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <title>Prince Tchibozo — Informatique industrielle</title>
 <link rel="icon" type="image/png" href="favicon.png">
-<link rel="stylesheet" href="style.css?v=projects3">
-<link rel="stylesheet" href="print.css?v=projects3" media="print">
+<link rel="stylesheet" href="style.css?v=atelier1">
+<link rel="stylesheet" href="print.css?v=atelier1" media="print">
 <body>
+<a class="skip" href="#projets">Aller aux projets</a>
 <svg style="display:none" xmlns="http://www.w3.org/2000/svg">
 <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
 <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="m3 7 9 6 9-6"/></symbol>
@@ -18,30 +21,37 @@
 <button id="menu" aria-controls="navigation" aria-label="Menu" aria-expanded="false">☰</button>
 </div></header>
 <main>
-<section id="accueil"><canvas aria-hidden="true"></canvas><div class="wrap hero">
+<section id="accueil"><div class="wrap hero">
 <div>
 <div class="intro">Bonjour, je suis</div>
 <h1>Prince <br><em>Tchibozo</em></h1>
-<p>Agent de maintenance en informatique industrielle, je programme des cartes électroniques, je câble des montages et je relie des capteurs à des tableaux de bord.</p>
+<p><strong>Agent de maintenance en informatique industrielle.</strong> Je programme des cartes électroniques et je relie des capteurs à des tableaux de bord.</p>
 <div class="actions"><a class="btn primary" href="#projets">Voir mes projets <svg><use href="#arrow"/></svg></a>
 <a class="btn outline" href="Prince-Tchibozo.pdf?v=mentor" download="Prince-Tchibozo.pdf"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Mon CV</a></div>
 </div>
 <div class="photo">
-<div class="portrait"><img src="prince.jpg" alt="Portrait de Prince Tchibozo">
+<svg class="scribble" aria-hidden="true" viewBox="0 0 150 95"><path d="M3 81C37 90 98 59 81 29S23 54 86 59Q112 61 143 15M119 26L144 13L142 40"/></svg>
+<svg class="rays" aria-hidden="true" viewBox="0 0 90 90"><path d="M12 41 19 6M34 52 67 19M47 72 84 66"/></svg>
+<div class="portrait">
+<img src="prince.jpg" width="600" height="600" alt="Portrait de Prince Tchibozo">
+<div class="location"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10q0 5-8 12-8-7-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Cotonou, Bénin</div>
 </div>
-<div class="orbit" aria-hidden="true"><i></i><i></i><i></i></div>
-<div class="star" aria-hidden="true"></div>
-<div class="star small" aria-hidden="true"></div>
-<div class="location"><svg viewBox="0 0 24 24"><path d="M20 10q0 5-8 12-8-7-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Cotonou, Bénin</div>
 </div></div>
 </section>
-<section id="projets"><div class="wrap"><small>01 / Projets</small><h2>Réalisations en informatique industrielle<span>.</span></h2>
-<div class="feature"><img src="prototype.jpg" alt="Montage du prototype de mesure de la pollution de l’air"><div><small>Mémoire de licence · UCAO-UUC · 2024</small><h3>Détection de gaz et de particules fines</h3><p>Avec Jonathan Lokossou, j’ai conçu un dispositif qui suit la qualité de l’air à distance. Le MQ-7 détecte le monoxyde de carbone, le MQ-135 réagit à plusieurs gaz et le SDS011 mesure les particules fines.</p><p>Nous avons programmé la carte dans l’IDE Arduino et conçu le circuit imprimé pour réunir les composants du prototype.</p></div></div>
+<div class="stack"><div class="wrap">
+<span>Arduino</span><span>ESP32</span><span>Python</span><span>Node-RED</span><span>MQTT</span><span>Java</span>
+</div></div>
+<section id="projets"><div class="wrap"><small>01 / Projets</small><h2>Réalisations en <em>informatique industrielle</em><span>.</span></h2>
+<div class="feature"><figure><img loading="lazy" width="1280" height="960" src="prototype.jpg" alt="Montage du prototype de mesure de la pollution de l’air"><figcaption>Prototype ESP32 · UCAO-UUC, 2024</figcaption></figure><div><small>Mémoire de licence · UCAO-UUC · 2024</small><h3>Détection de gaz et de particules fines</h3><p>Avec Jonathan Lokossou, j’ai conçu un dispositif qui suit la qualité de l’air à distance. Le MQ-7 détecte le monoxyde de carbone, le MQ-135 réagit à plusieurs gaz et le SDS011 mesure les particules fines.</p><p>Nous avons programmé la carte dans l’IDE Arduino et conçu le circuit imprimé pour réunir les composants du prototype.</p></div></div>
 <div class="feature"><div><small>Démonstration interactive</small><h3>Suivi à distance de la qualité de l’air</h3><p>Depuis un téléphone, l’application Remote-RED permet de consulter les mesures et leur historique. La carte ESP32 envoie les données par Wi-Fi à Mosquitto, qui les transmet au tableau de bord Node-RED via MQTT.</p>
-<p>Sélectionnez un capteur pour visualiser l’évolution de son signal sur une minute. Les données présentées sont simulées.</p></div>
+<p>Sélectionnez un capteur pour visualiser l’évolution de son signal sur une minute. Déplacez le curseur sur la courbe pour lire chaque valeur simulée.</p></div>
 <div class="demo"><small>Données simulées · Signal relatif</small>
 <div class="sensors"><button aria-pressed="true">MQ-7</button><button aria-pressed="false">MQ-135</button><button aria-pressed="false">SDS011</button><output></output></div>
-<p id="signal" aria-live="polite"></p><svg viewBox="0 0 400 120" aria-hidden="true"><polyline/></svg>
+<div class="reading"><span id="signal"></span><span id="instant"></span></div>
+<div class="trace"><svg viewBox="0 0 400 120" aria-hidden="true">
+<defs><linearGradient id="fill" x2="0" y2="1"><stop stop-color="#ff602c" stop-opacity=".45"/><stop offset="1" stop-color="#ff602c" stop-opacity="0"/></linearGradient></defs>
+<polygon fill="url(#fill)" stroke="none"/><polyline/><line y1="0" y2="120" stroke-dasharray="3 5"/><circle r="5" fill="white"/></svg>
+<input type="range" min="0" max="60" value="60" aria-label="Instant de la mesure simulée"></div>
 <div class="axis"><span>−60 s</span><span>−30 s</span><span>0 s</span></div></div></div>
 <aside class="lesson">
 <h3>Compétences acquises en systèmes connectés</h3>
@@ -88,7 +98,7 @@
 </article>
 </div></div></section>
 <section id="competences"><div class="wrap">
-<small>02 / Savoir-faire</small><h2>Compétences en programmation et maintenance<span>.</span></h2>
+<small>02 / Savoir-faire</small><h2>Compétences en <em>programmation et maintenance</em><span>.</span></h2>
 <div class="cards">
 <article><svg viewBox="0 0 24 24"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 3l-4 18"/></svg><h3>Développement de programmes et d’interfaces web</h3><p>C, Python, Java, HTML et CSS</p><p>J’utilise la programmation pour relier une action sur une page web à une commande sur une carte électronique.</p></article>
 
@@ -98,7 +108,7 @@
 
 </div></div><div class="wrap languages"><strong>Langues</strong> Français · Anglais · Fon</div>
 <div class="wrap tools"><strong>Création visuelle</strong> Canva · Dessin</div></section>
-<section id="parcours"><div class="wrap"><small>03 / Parcours</small><h2>Formation et expériences professionnelles<span>.</span></h2>
+<section id="parcours"><div class="wrap"><small>03 / Parcours</small><h2>Formation et <em>expériences professionnelles</em><span>.</span></h2>
 <div class="columns"><div><h3>Formations</h3>
 <b>2021 – 2024 · UCAO-UUC</b>Licence professionnelle en informatique industrielle et maintenance
 <b>2021 · Jean Piaget 2</b>Baccalauréat scientifique, série D<b>Projet de poursuite d’études</b>Je souhaite approfondir la programmation, l’automatisation et la cybersécurité pour mieux protéger les systèmes industriels connectés.</div>
@@ -106,14 +116,14 @@
 <b>Août 2024 · Concentrix Bénin</b>Conseiller clientèle pour Carrefour
 <b>Mars – mai 2024 · ADESTI</b>Stage en maintenance industrielle, câblage et programmation de microcontrôleurs
 <b>Avril – mai 2022 · FNM</b>Stage académique au Fonds national de microfinance<b>2022 – 2024 · LASAP</b>Président des jeunes de l’association Les Amis de Saint Antoine de Padoue</div></div></div><div class="wrap cv"><a class="btn outline" href="Prince-Tchibozo.pdf?v=mentor" download="Prince-Tchibozo.pdf"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Mon CV</a></div></section>
-<section id="contact"><div class="wrap columns"><div><small>04 / Échange</small><h2>Contact et opportunités professionnelles<span>.</span></h2><p>Vous proposez un stage, une alternance ou un projet en informatique industrielle ? Écrivez-moi.</p><a href="mailto:sahadkelveen@gmail.com">sahadkelveen@gmail.com</a></div>
+<section id="contact"><div class="wrap columns"><div><small>04 / Échange</small><h2>Contact et <em>opportunités professionnelles</em><span>.</span></h2><p>Vous proposez un stage, une alternance ou un projet en informatique industrielle ? Écrivez-moi.</p><a href="mailto:sahadkelveen@gmail.com">sahadkelveen@gmail.com</a></div>
 <form><label>Nom<input name="nom" required maxlength="80" autocomplete="name"></label><label>Adresse e-mail<input name="email" type="email" required autocomplete="email"></label><label>Message<textarea name="message" required rows="5" maxlength="1200"></textarea></label>
 <button class="btn primary">Préparer l’e-mail <svg><use href="#mail"/></svg></button><p role="status">L’envoi se fait dans votre application de messagerie.</p></form></div></section>
 </main>
 <footer class="wrap"><a class="logo" href="#accueil" aria-label="Prince Tchibozo — Accueil"><img src="monogram.svg" width="62" height="42" alt="PT"></a><small>© 2026 Prince Tchibozo</small><a href="#accueil">Retour en haut <svg><use href="#arrow"/></svg></a></footer>
 <script src="site.js"></script>
-<script src="visuals.js"></script>
-<script src="sensors.js"></script>
-<script src="workshop.js?v=projects3"></script>
+
+<script src="sensors.js?v=atelier1"></script>
+<script src="workshop.js?v=atelier1"></script>
 <script src="contact.js"></script>
 </body></html>

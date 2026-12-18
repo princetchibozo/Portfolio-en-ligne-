@@ -29,3 +29,11 @@ article p:first-of-type{font-weight:400}
 b{margin-top:10px}
 #parcours .columns>div{padding-left:12px}
 b:before{display:none}
+.hero{display:grid;align-items:center}
+.portrait img{display:block;width:100%;height:auto;border-radius:50%}
+.location{background:none;color:var(--ink)}
+.workshop{display:grid}
+h2 em{font-style:normal}
+.brief a{display:none}
+body{font-family:Arial,sans-serif}
+section{padding:6px 0}
