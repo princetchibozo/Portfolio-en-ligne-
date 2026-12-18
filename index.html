@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prince Tchibozo — Informatique industrielle</title>
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="stylesheet" href="style.css">
+<body>
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+<symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="m3 7 9 6 9-6"/></symbol>
+</svg>
+<header><div class="wrap">
+<a class="logo" href="#accueil" aria-label="Prince Tchibozo — Accueil"><img src="monogram.svg" width="62" height="42" alt="PT"></a>
+<nav id="navigation"><a href="#accueil" aria-current="location">Accueil</a><a href="#projets">Projets</a><a href="#competences">Compétences</a><a href="#parcours">Parcours</a></nav>
+<a class="btn" href="#contact">Me contacter <svg><use href="#arrow"/></svg></a>
+<button id="menu" aria-controls="navigation" aria-label="Menu" aria-expanded="false">☰</button>
+</div></header>
+<main>
+<section id="accueil"><canvas aria-hidden="true"></canvas><div class="wrap hero">
+<div>
+<div class="intro">Bonjour, je suis</div>
+<h1>Prince <br><em>Tchibozo</em></h1>
+<p>Je conçois des objets connectés et j’explore la cybersécurité pour mieux protéger les systèmes industriels.</p>
+<div class="actions"><a class="btn primary" href="#projets">Voir mes projets <svg><use href="#arrow"/></svg></a>
+<a class="btn outline" href="Prince-Tchibozo.pdf" download><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Mon CV</a></div>
+</div>
+<div class="photo">
+<div class="portrait"><img src="prince.jpg" alt="Portrait de Prince Tchibozo">
+</div>
+<div class="orbit" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="star" aria-hidden="true"></div>
+<div class="star small" aria-hidden="true"></div>
+<div class="location"><svg viewBox="0 0 24 24"><path d="M20 10q0 5-8 12-8-7-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Cotonou, Bénin</div>
+</div></div>
+</section>
+<section id="projets"><div class="wrap"><small>01 / Projets</small><h2>Réalisations en informatique industrielle<span>.</span></h2>
+<div class="feature"><img src="prototype.jpg" alt="Montage du prototype de mesure de la pollution de l’air"><div><small>Mémoire de licence · 2024</small><h3>Détection de gaz par capteurs connectés</h3><p>Le prototype que j’ai réalisé avec Jonathan Lokossou détecte la présence de gaz dans une pièce grâce aux capteurs MQ-2 et MQ-7. Une carte ESP32 transmet les mesures par Wi-Fi.</p><p>Nous avons programmé la carte dans l’IDE Arduino et conçu le circuit imprimé pour réunir les composants du prototype.</p></div></div>
+<div class="feature"><div><small>Démonstration interactive</small><h3>Suivi à distance de la qualité de l’air</h3><p>Notre prototype permet de consulter à distance les mesures de deux capteurs de gaz depuis une interface web. La carte ESP32 transmet les données au tableau de bord Node-RED via le protocole MQTT.</p>
+<p>Sélectionnez un capteur pour visualiser l’évolution de son signal sur une minute. Les données présentées sont simulées.</p></div>
+<div class="demo"><small>Données simulées · Signal relatif</small>
+<div class="sensors"><button aria-pressed="true">MQ-2</button><button aria-pressed="false">MQ-7</button><output></output></div>
+<svg viewBox="0 0 400 120" aria-hidden="true"><polyline/></svg>
+<div class="axis"><span>−60 s</span><span>−30 s</span><span>0 s</span></div></div></div>
+<aside class="lesson">
+<h3>Compétences acquises en systèmes connectés</h3>
+<p>Ce projet m’a permis de programmer un microcontrôleur, de concevoir un circuit électronique et de transmettre des mesures vers une interface web. Je souhaite désormais approfondir la sécurisation de ces échanges.</p>
+</aside>
+<details><summary>Portfolio personnel</summary><p>J’ai réuni mes projets et mon parcours sur un site adapté aux ordinateurs et aux téléphones, avec une version téléchargeable de mon CV.</p></details></div></section>
+<section id="competences"><div class="wrap">
+<small>02 / Savoir-faire</small><h2>Compétences en programmation et maintenance<span>.</span></h2>
+<div class="cards">
+<article><svg viewBox="0 0 24 24"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 3l-4 18"/></svg><h3>Développement de programmes et d’interfaces web</h3><p>C, Python, Java, HTML et CSS</p><p>Je passe du code des microcontrôleurs aux interfaces web, comme celles de ce portfolio.</p></article>
+
+<article><svg viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2"/><path d="M9 9h6v6H9zM9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3"/></svg><h3>Conception de dispositifs connectés</h3><p>Arduino, ESP32 et capteurs de gaz</p><p>Je relie les capteurs à une carte qui publie ses mesures par Wi-Fi via MQTT.</p></article>
+
+<article><svg viewBox="0 0 24 24"><path d="M2 12h5l3-9 4 18 3-9h5"/></svg><h3>Diagnostic des équipements industriels</h3><p>Diagnostic et suivi des équipements</p><p>Ma formation m’a appris à rechercher l’origine d’une anomalie et à vérifier le fonctionnement des équipements.</p></article>
+
+</div></div><div class="wrap languages"><strong>Langues</strong> Français · Anglais · Fon</div></section>
+<section id="parcours"><div class="wrap"><small>03 / Parcours</small><h2>Formation et expériences professionnelles<span>.</span></h2>
+<div class="columns"><div><h3>Formations</h3>
+<b>2021 – 2024 · UCAO-UUC</b>Licence professionnelle en informatique industrielle et maintenance
+<b>2021 · Jean Piaget 2</b>Baccalauréat scientifique, série D<b>Objectif de formation</b>Approfondir la cybersécurité des systèmes et des réseaux.</div>
+<div><h3>Expériences</h3><b>Août 2024 · Concentrix Bénin</b>Conseiller client
+<b>Mars – mai 2024 · ADESTI</b>Stage professionnel en maintenance industrielle
+<b>Avril – mai 2022 · FNM</b>Stage académique au Fonds national de microfinance<b>2022 – 2024 · LASAP</b>Président des jeunes de l’association Les Amis de Saint Antoine de Padoue</div></div></div><div class="wrap cv"><a class="btn outline" href="Prince-Tchibozo.pdf" download><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Mon CV</a></div></section>
+<section id="contact"><div class="wrap columns"><div><small>04 / Échange</small><h2>Contact et opportunités professionnelles<span>.</span></h2><p>Vous souhaitez parler d’un projet, de mon parcours ou d’une opportunité de stage ? Écrivez-moi.</p><a href="mailto:sahadkelveen@gmail.com">sahadkelveen@gmail.com</a></div>
+<form><label>Nom<input name="nom" required maxlength="80" autocomplete="name"></label><label>Adresse e-mail<input name="email" type="email" required autocomplete="email"></label><label>Message<textarea name="message" required rows="5" maxlength="1200"></textarea></label>
+<button class="btn primary">Préparer l’e-mail <svg><use href="#mail"/></svg></button><p role="status">L’envoi se fait dans votre application de messagerie.</p></form></div></section>
+</main>
+<footer class="wrap"><a class="logo" href="#accueil" aria-label="Prince Tchibozo — Accueil"><img src="monogram.svg" width="62" height="42" alt="PT"></a><a href="#accueil">Retour en haut <svg><use href="#arrow"/></svg></a></footer>
+<script src="site.js"></script>
+<script src="visuals.js"></script>
+<script src="sensors.js"></script>
+<script src="contact.js"></script>
+</body></html>

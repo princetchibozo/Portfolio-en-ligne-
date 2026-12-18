@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 76 52" role="img" aria-labelledby="title">
+  <title id="title">Prince Tchibozo</title>
+  <g transform="translate(12 3) skewX(-13)">
+    <path fill="#151e30" d="M0 0H21C32 0 38 6 38 16S32 32 21 32H15V21H21C25 21 27 19 27 16S25 11 21 11H0ZM0 15H11V40L0 46Z"/>
+    <path fill="#ff602c" d="M35 0H62V11H53V40L42 46V11C41 6 39 3 35 0Z"/>
+  </g>
+</svg>
